@@ -1,0 +1,83 @@
+Write a program to print the elements from List using normal for loop.
+package learning;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Collections_Assignt {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//to print the list using normal loop
+		List<String> list = new ArrayList<>();
+
+		list.add("Java");
+		list.add("SQL");
+		list.add("C#");
+		list.add("HTML");
+		System.out.println("List the elements");
+
+		for (int i=0; i<list.size(); i++)  {
+		System.out.println(list.get(i));
+		}
+
+	}
+
+Write a program to store the elements in Set and print by sorting order.
+package learning;
+
+import java.util.Set;
+import java.util.TreeSet;
+
+public class Collections_Assignt {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//store elements in set and print in sorted order 
+		Set <Integer> set  = new TreeSet<>();
+		set.add(30);
+		set.add(50);
+		set.add(20);
+		set.add(10);
+		set.add(40);
+		System.out.println("Sorted set elements");
+
+		for (Integer value : set)  {
+		System.out.println(value);
+		}
+	}
+
+}
+
+Write a program to store the elements in Map <String,String> and print the elements.
+package learning;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Map.Entry;
+
+
+public class Collections_Assignt {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//to store and print the elements in string
+		Map<String, String> map = new HashMap<>();
+		map.put("Name", "Abirami");
+		map.put("Department", "BBA");
+		map.put("College", "SRM");
+		map.put("Location", "Chennai");
+		System.out.println("Map Elements:  ");
+
+		for (Map.Entry<String, String> entry : map.entrySet()) {
+		    System.out.println(entry.getKey() + " : " + entry.getValue());
+		}
+	}
+	
+
+}
+
+}
